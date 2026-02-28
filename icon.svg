@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b35;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff8c42;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4ecdc4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a535c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="128" height="128" rx="20" fill="url(#grad1)" />
+  
+  <!-- Ticket shape -->
+  <rect x="20" y="30" width="88" height="68" rx="8" fill="white" opacity="0.9" />
+  <circle cx="28" cy="38" r="4" fill="#ff6b35" />
+  <circle cx="100" cy="38" r="4" fill="#ff6b35" />
+  <circle cx="28" cy="88" r="4" fill="#ff6b35" />
+  <circle cx="100" cy="88" r="4" fill="#ff6b35" />
+  
+  <!-- Lightning bolt (for speed) -->
+  <path d="M64 45 L55 65 L70 65 L62 85 L78 65 L63 65 Z" fill="url(#grad2)" />
+  
+  <!-- Text -->
+  <text x="64" y="115" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="white">抢票</text>
+</svg>

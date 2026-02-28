@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            width: 300px;
+            padding: 15px;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .btn {
+            padding: 8px 16px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            text-align: center;
+        }
+        .start-btn {
+            background-color: #ff6b35;
+            color: white;
+        }
+        .stop-btn {
+            background-color: #ccc;
+            color: black;
+        }
+        .status {
+            padding: 8px;
+            border-radius: 4px;
+            text-align: center;
+            font-size: 12px;
+        }
+        .running {
+            background-color: #d4edda;
+            color: #155724;
+        }
+        .stopped {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+        .settings {
+            margin-top: 10px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 12px;
+        }
+        input[type="number"] {
+            width: 100%;
+            padding: 4px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <button id="toggleBtn" class="btn start-btn">开始抢票</button>
+        <div id="status" class="status stopped">已停止</div>
+        
+        <div class="settings">
+            <label>刷新间隔 (毫秒):</label>
+            <input type="number" id="interval" min="100" max="5000" value="1000">
+            
+            <label>自动提交 (如果找到可购买票):</label>
+            <input type="checkbox" id="autoSubmit">
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
